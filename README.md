@@ -7,7 +7,7 @@ A food delivery service requires a lot of coordination as it has to keep track o
 - `tables.sql` makes all 11 tables.
 - `triggers.sql` makes the triggers that check the business rules.
 - `views.sql` makes the 3 views.
-- `demo_data.sql` inserts sample data into the tables.
+- `sample_data.sql` inserts sample data into the tables.
 - `queries.sql` contains 13 queries that demonstrate the functionality of the database.
 - `test_cases.sql` contains 19 test cases that check the business rules.
 - `test_results.md` contains a summary of the test results.
@@ -20,7 +20,7 @@ We only used CSDB2 so connect to that under Villanova's Wi-Fi. Copy and paste th
 1. `tables.sql`
 2. `triggers.sql`
 3. `views.sql`
-4. `demo_data.sql`
+4. `sample_data.sql`
 5. `queries.sql`
 6. `test_cases.sql`
 
